@@ -90,23 +90,25 @@ The total cost includes prediction-related expenses and model retraining expense
 Cost-Optimal-Retraining/
 │
 ├── dataset/
-│   └── README.md
+│   └── credit_card_transactions-ibm_v2.csv
 │
 ├── notebooks/
-│   └── experiment.ipynb
+│   └── (place experiment notebooks here)
 │
 ├── results/
-│   └── graphs/
+│   ├── graphs/
+│   │   └── 01_total_cost.png ... 12_tradeoff.png
+│   ├── monthly_results.csv
+│   └── policy_summary.csv
 │
 ├── src/
-│   └── main.py
+│   ├── make_graphs.py
+│   └── retrain.py
 │
 ├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
-
-*Adjust the filenames and folders to match your actual repository.*
 
 ## Installation and Execution
 
