@@ -5,5 +5,7 @@ __pycache__/
 venv/
 .env
 *.csv
+!results/monthly_results.csv
+!results/policy_summary.csv
 *.pkl
 *.joblib
