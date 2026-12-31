@@ -19,7 +19,7 @@ This project compares different retraining strategies to identify an approach th
 
 ## Dataset
 
-**Dataset:** IBM Credit Card Transactions Dataset (Altman)
+**Dataset name:** IBM Credit Card Transactions Dataset
 
 **Source:** https://www.kaggle.com/datasets/ealtman2019/credit-card-transactions
 
