@@ -92,9 +92,6 @@ Cost-Optimal-Retraining/
 ├── dataset/
 │   └── credit_card_transactions-ibm_v2.csv
 │
-├── notebooks/
-│   └── (place experiment notebooks here)
-│
 ├── results/
 │   ├── graphs/
 │   │   └── 01_total_cost.png ... 12_tradeoff.png
